@@ -10,13 +10,13 @@ Hvis du er forvirret, og du leder efter en sikker og sikker måde at importere Z
 
 **Trin til at importere Zimbra-data til Exchange Server ved hjælp af Zimbra Tool**
 
-● Kør Zimbra-værktøjet på dit system.
-● Vælg filerne, og gå til knappen 'Tilføj filer og tilføj mapper'.
-● Du kan klikke på 'Preview' for at få vist filerne.
-● Gå til knappen 'Eksporter', og klik på 'Exchange Server' -kontoen fra de tilgængelige indstillinger.
-● Udfyld de rigtige legitimationsoplysninger for din Live Exchange Server-konto.
-● Klik på 'Konverter' -indstillingen.
-● Klik derefter på 'Udfør'.
+* Kør Zimbra-værktøjet på dit system.
+* Vælg filerne, og gå til knappen 'Tilføj filer og tilføj mapper'.
+* Du kan klikke på 'Preview' for at få vist filerne.
+* Gå til knappen 'Eksporter', og klik på 'Exchange Server' -kontoen fra de tilgængelige indstillinger.
+* Udfyld de rigtige legitimationsoplysninger for din Live Exchange Server-konto.
+* Klik på 'Konverter' -indstillingen.
+* Klik derefter på 'Udfør'.
 
 Vi håber, at vi efter at have læst bloggen har hjulpet dig med at forstå, hvorfor det er en bedre mulighed at vælge et professionelt Zimbra-værktøj i stedet for at vælge den manuelle måde at importere data på. Det kan vise sig at være farligt, så vi foreslår, at du vælger omhyggeligt, da hele dataene kan blive korrupte.
 
