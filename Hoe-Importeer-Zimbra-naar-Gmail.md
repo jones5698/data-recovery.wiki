@@ -20,14 +20,14 @@ Zimbra naar Gmail Converter heeft meerdere functies en een eenvoudige GUI en een
 
 **Een stapsgewijze handleiding voor het importeren van Zimbra naar Gmail met behulp van Zimbra naar Gmail Converter**
 
-● Installeer en voer Zimbra naar Gmail Converter uit op uw computer.
-● Druk op de knop ‘Bestand selecteren’.
-● Dubbelklik op de knop ‘Openen’ om door Zimbra-items te bladeren.
-● Klik met de rechtermuisknop op de optie ‘Gmail’ uit de beschikbare bestandsindelingen.
-● Klik op het tabblad ‘Exporteren’.
-● Klik met de rechtermuisknop op het tabblad ‘Bestemmingspad’.
-● Klik nu op de knop ‘Berichten filteren’ om items tussen twee datums te kiezen.
-● Klik op de knop ‘Converteren’.
+* Installeer en voer Zimbra naar Gmail Converter uit op uw computer.
+* Druk op de knop ‘Bestand selecteren’.
+* Dubbelklik op de knop ‘Openen’ om door Zimbra-items te bladeren.
+* Klik met de rechtermuisknop op de optie ‘Gmail’ uit de beschikbare bestandsindelingen.
+* Klik op het tabblad ‘Exporteren’.
+* Klik met de rechtermuisknop op het tabblad ‘Bestemmingspad’.
+* Klik nu op de knop ‘Berichten filteren’ om items tussen twee datums te kiezen.
+* Klik op de knop ‘Converteren’.
 
 **Samenvatting**
 
