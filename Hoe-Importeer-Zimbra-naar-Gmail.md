@@ -2,15 +2,15 @@ Zoals de meesten van jullie al weten dat Zimbra Desktop een gratis e-mailclient 
 
 **Hoe Zimbra handmatig naar Gmail te importeren?**
 
-● Ga naar de Zimbra Desktop op uw computer.
-● Klik op het tabblad ‘Voorkeuren’.
-● Dubbelklik op de knop ‘Accounts’.
-● Klik op de optie ‘Nieuw account toevoegen’.
-● Dubbelklik nu op de ‘Gmail’ knop.
-● Dien nu de inloggegevens van uw Gmail-account in
-● Schakel ‘IMAP’ in met uw Gmail-account.
-● Klik op de knop ‘Valideren en opslaan’.
-● Klik op OK.
+* Ga naar de Zimbra Desktop op uw computer.
+* Klik op het tabblad ‘Voorkeuren’.
+* Dubbelklik op de knop ‘Accounts’.
+* Klik op de optie ‘Nieuw account toevoegen’.
+* Dubbelklik nu op de ‘Gmail’ knop.
+* Dien nu de inloggegevens van uw Gmail-account in
+* Schakel ‘IMAP’ in met uw Gmail-account.
+* Klik op de knop ‘Valideren en opslaan’.
+* Klik op OK.
 
 Zorg ervoor dat u de handmatige methode om Zimbra naar het Gmail-account te importeren niet volgt. Maak geen grote fout bij het implementeren van de bovengenoemde stappen, want een onjuiste stap kan gegevensverlies veroorzaken en uw volledige gegevens wissen en ontoegankelijk maken. Zorg ervoor dat u geen risico neemt en kies voor een tool van derden.
 
