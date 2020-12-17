@@ -14,9 +14,9 @@ As you are already aware that many people from all over the world use Zimbra to 
 * Double-click on the ‘Validate and Save’ button.
 * Now, opt for the ‘Drag and Drop’ tab to convert Zimbra to Gmail.
 
-We suggest you avoid using the manual approach as it does not provide a guarantee of a successful conversion of data from Zimbra to Gmail account. Make certain that you completely avoid using the manual method and use a reliable Zimbra to Gmail Migration Tool to convert Zimbra to Gmail safely. The users cannot perform selective and oversized conversion of Zimbra to Gmail so make sure that you go for a safer way.
+We suggest you avoid using the manual approach as it does not provide a guarantee of a successful conversion of data from Zimbra to a Gmail account. Make certain that you completely avoid using the manual method and use a reliable Zimbra to Gmail Migration Tool to convert Zimbra to Gmail safely. The users cannot perform selective and oversized conversion of Zimbra to Gmail so make sure that you go for a safer way.
 
-**Zimbra to Gmail Migration Tool: A Safe and Direct Way to Convert Zimbra to Gmail** 
+**Zimbra to Gmail Migration Tool: Direct Way to Convert Zimbra to Gmail** 
 
 Make sure that you opt for a professional third-party tool that is, Zimbra to Gmail Converter. The single powerful tool enables the users to perform quick yet safe conversion of data from Zimbra to Google Takeout, Google Vault, Gmail, Google Drive, G Suite, and etc. The software has the ‘Batch Conversion’ feature that allows its users to select multiple Zimbra items at once. Another major feature of the tool is that it includes the ‘Selective’ option that facilitates the users to perform conversion of the selected data from Zimbra to Gmail. The tool supports all editions of Outlook and Windows. Perform a safe and quick conversion of Zimbra to Gmail via using the robust tool.
 
