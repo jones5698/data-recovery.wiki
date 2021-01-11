@@ -5,12 +5,12 @@ Leter du etter måter å overføre Lotus Notes til Office 365-konto? Hvis svaret
 
 La oss advare hvis du planlegger å bruke den manuelle metoden for å overføre Lotus Notes til Office 365-konto. Forsikre deg om at du er klar over risikoen som brukerne kan slette dataene og slette dem permanent. Konverteringsprosessen via den manuelle tilnærmingen er vanskelig og komplisert, så unngå å bruke den. Nedenfor har vi nevnt de manuelle trinnene for å migrere Lotus Notes NSF-filer til Office 365-konto ved å bruke den manuelle tilnærmingen:
 
-● Start NSF og trykk på NSF-filene du vil overføre.
-● Trykk på Fil> Eksporter-fanen.
-● Bla gjennom filene til stedet der du vil migrere NSF-filene, og lagre filen i ønsket filformat.
-● Trykk på ‘OK’.
-● Velg kontoalternativet ‘Office 365’ og send legitimasjonen til kontoen din riktig.
-● Klikk nå på 'Fullfør' -fanen.
+* Start NSF og trykk på NSF-filene du vil overføre.
+* Trykk på Fil> Eksporter-fanen.
+* Bla gjennom filene til stedet der du vil migrere NSF-filene, og lagre filen i ønsket filformat.
+* Trykk på ‘OK’.
+* Velg kontoalternativet ‘Office 365’ og send legitimasjonen til kontoen din riktig.
+* Klikk nå på 'Fullfør' -fanen.
 
 Ovennevnte er trinnene for å [migrere Lotus Notes til Office 365](https://www.kdetools.com/nsf/office-365/)-kontoen ved å bruke den manuelle måten. Som de fleste av dere allerede vet at det ikke garanterer 100% konvertering av data, og brukeren kan ødelegge hele NSF-postkassedataene og slette dem permanent. Hvis du planlegger å bruke den manuelle metoden, må du utføre hvert trinn nøye og ikke gjøre en eneste feil.
 
