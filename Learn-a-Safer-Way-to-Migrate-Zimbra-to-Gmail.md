@@ -4,11 +4,11 @@ Zimbra email application offers many features that allow the user to handle thei
 
 There is no direct way to migrate Zimbra files to Gmail account using the manual way. The user cannot use the manual approach to migrate their Zimbra data and would have to go for a professional solution. If you are looking for a safe and easy way to perform  Zimbra to Gmail migration, then opt for a Zimbra converter that ensures a risk-free conversion. 
 
-**Zimbra Converter: The Ideal Choice to Migrate Zimbra to Gmail**
+**Zimbra to Gmail Converter: The Ideal Choice to Migrate Zimbra to Gmail**
 
 We suggest you opt for the Zimbra converter as it is the right pick for you. It ensures safety and provides a 100 % result. The user can perform a safe file conversion to any file format using the advanced tool. Just make sure that you opt for a reliable converter that can perform the conversion without changing the Metadata and the folder structure. 
 
-**Steps Migrate Zimbra to Gmail by Using Zimbra Converter**
+**Steps Migrate Zimbra to Gmail by Using Zimbra to Gmail Converter**
 
 * Download, install and run Zimbra converter on your system.
 * Choose the files by clicking on the ‘Add Files and Add Folders’ option.
@@ -17,7 +17,7 @@ We suggest you opt for the Zimbra converter as it is the right pick for you. It 
 * Fill the right credentials of your Gmail account.
 * Click on the ‘Convert’ tab.
 
-If you are looking for a reliable and safe way to perform a safe conversion of Zimbra files to the Gmail account, then opt for the best Zimbra converter that ensures a secure file conversion without changing the folder structure and email Metadata.
+If you are looking for a reliable and safe way to perform a safe conversion of Zimbra files to the Gmail account, then opt for the best Zimbra to Gmail Converter that ensures a secure file conversion without changing the folder structure and email Metadata.
 
 **Summary**
 
