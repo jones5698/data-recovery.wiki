@@ -1,3 +1,5 @@
+
+
 De fleste brugere fra hele verden bruger Zimbra til at sende og gemme deres e-mails, kalendere, mapper, kontakter, undermapper, opgaver osv. Ikke alle brugere er imidlertid i stand til at forstå grænsefladen og funktionerne i Zimbra, da de finder det en udfordrende opgave til at håndtere det, så de ser efter måder, hvordan man migrerer Zimbra til PST. Denne blog diskuterer en hurtig og sikker metode til at implementere migreringsprocessen på ingen tid.
 
 **Migrer Zimbra til PST-format via den manuelle metode:**
