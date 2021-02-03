@@ -4,15 +4,15 @@ De flesta av er är medvetna om att MBOX stöds av flera e-postklientapplikation
 
 **Migrera Zimbra till MBOX direkt genom att använda Zimbra till MBOX Converter**
 
-● Ladda ner, installera och kör Zimbra till MBOX Converter på ditt system
-● Dubbelklicka på fliken ”Öppna”.
-● Tryck på alternativet "Lägg till fil" eller "Lägg till mapp".
-● Visa nu ”Förhandsgranskning” av Zimbra-objekt.
-● Gå till alternativet "Exportera" från knappen "Meny".
-● Dubbelklicka på alternativet "Bläddra" för att välja önskad sökväg för att spara den nyligen konverterade filen.
-● Högerklicka på “MBOX” för att migrera Zimbra till MBOX-format.
-● Högerklicka på knappen ”Meddelandefiltrering” för att migrera Zimbra mellan två datum.
-● Gå till alternativet ”Konvertera nu”.
+* Ladda ner, installera och kör Zimbra till MBOX Converter på ditt system
+* Dubbelklicka på fliken ”Öppna”.
+* Tryck på alternativet "Lägg till fil" eller "Lägg till mapp".
+* Visa nu ”Förhandsgranskning” av Zimbra-objekt.
+* Gå till alternativet "Exportera" från knappen "Meny".
+* Dubbelklicka på alternativet "Bläddra" för att välja önskad sökväg för att spara den nyligen konverterade filen.
+* Högerklicka på “MBOX” för att migrera Zimbra till MBOX-format.
+* Högerklicka på knappen ”Meddelandefiltrering” för att migrera Zimbra mellan två datum.
+* Gå till alternativet ”Konvertera nu”.
 
 **Varför ska du använda Zimbra till MBOX Converter för att migrera Zimbra till MBOX?**
 
