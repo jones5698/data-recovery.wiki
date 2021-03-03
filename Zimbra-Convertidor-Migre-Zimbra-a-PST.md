@@ -4,17 +4,17 @@ Zimbra es una aplicación de escritorio que está disponible en Linux, Mac OS, W
 
 Recomendamos encarecidamente a nuestros lectores que utilicen Zimbra Converter para migrar Zimbra a PST. Si un usuario opta por una herramienta de terceros para llevar a cabo el proceso de migración, entonces puede mover datos de Zimbra a PST de forma segura. Usar una herramienta de terceros en lugar del método manual es una mejor opción, ya que los usuarios pueden estar seguros del resultado y no arriesgar los datos. No existen limitaciones mayores o menores al usar la herramienta de terceros en comparación con el método manual. Si un usuario comete un error importante al utilizar el método manual, es posible que no pueda migrar todos los datos y también ponga en riesgo la seguridad.
 
-La herramienta está integrada con las principales características que permiten a los usuarios migrar Zimbra a más de 10 formatos de archivo como NSF, VCF, ICS, MBOX, PDF, MSG, EML, PST, EMLX, O 365, Exchange Server, HTML, etc. El software consta de varias funciones más recientes que garantizan la seguridad y la migración del 100% de los datos de Zimbra al tipo de archivo deseado. La herramienta tiene "Conversión por lotes", "Elemento selectivo", "Filtrado de mensajes", "Dividir" y muchas funciones más potentes que ayudarán a los usuarios a migrar Zimbra a PST de forma directa y rápida.
+La herramienta está integrada con las principales características que permiten a los usuarios migrar Zimbra a más de 10 formatos de archivo como NSF, VCF, ICS, MBOX, PDF, MSG, EML, PST, EMLX, Office 365, Exchange Server, HTML, etc. El software consta de varias funciones más recientes que garantizan la seguridad y la migración del 100% de los datos de Zimbra al tipo de archivo deseado. La herramienta tiene "Conversión por lotes", "Elemento selectivo", "Filtrado de mensajes", "Dividir" y muchas funciones más potentes que ayudarán a los usuarios a migrar Zimbra a PST de forma directa y rápida.
 
 **Aprenda los pasos para migrar Zimbra a PST a través de Zimbra Converter**
 
-● Abra Zimbra Converter en el sistema operativo.
-● Haga clic con el botón derecho en la opción "Preferencias".
-● Haga clic en la opción 'Abrir'.
-● Haga clic en los botones "Buzón único" o "Buzón múltiple".
+● Abra **Zimbra Converter** en el sistema operativo.
+● Haga clic con el botón derecho en la opción "**Preferencias**".
+● Haga clic en la opción '**Abrir**'.
+● Haga clic en los botones "**Buzón único**" o "**Buzón múltiple**".
 ● Seleccione las carpetas de Zimbra que necesita migrar.
 ● Explore las carpetas de Zimbra en la ubicación deseada.
-● Haga clic en "Aceptar".
+● Haga clic en "**Aceptar**".
 
 Siga los pasos mencionados anteriormente y migre Zimbra a PST en poco tiempo y de forma segura. Utiliza la herramienta para realizar todo el proceso de migración de forma segura y no utilices el método manual ya que implica múltiples riesgos y limitaciones por lo que sugerimos a nuestros lectores optar por una herramienta automatizada para garantizar la seguridad.
 
