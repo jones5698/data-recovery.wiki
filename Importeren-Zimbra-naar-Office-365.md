@@ -10,14 +10,14 @@ Er is geen handmatig proces om [importeren Zimbra naar Office 365](https://www.k
 
 Het gebruik van een krachtige en efficiënte tool om Zimbra naar een Office 365-account te importeren, is een veilige optie, omdat het een 100% succesvol positief resultaat garandeert. De gebruikers kunnen meerdere geavanceerde functies van de tool gebruiken en gegevens importeren van Zimbra naar een O 365-account. De tool heeft meerdere functies, zoals batchconversie, splitsingsoptie, selectief item en nog veel meer om het proces soepeler en gemakkelijker te maken. De gebruiker hoeft slechts een paar eenvoudige stappen te volgen en het proces snel te voltooien.
 
-● Voer KDETools Zimbra to Office 365 Converter uit op uw besturingssysteem.
-● Dubbelklik op het tabblad 'Voorkeur'.
-● Ga naar het tabblad 'Openen'.
-● Dubbelklik op de opties ‘Enkele mailbox’ of ‘Meerdere mailboxen’.
-● Klik met de rechtermuisknop op de Zimbra-mappen die u wilt importeren.
-● Klik op het tabblad ‘Office 365’ in de beschikbare lijst en voer de vereiste gegevens in.
-● Druk op de optie 'Bestand opslaan'.
-● Klik met de rechtermuisknop op het tabblad ‘OK’.
+* Voer KDETools Zimbra to Office 365 Converter uit op uw besturingssysteem.
+* Dubbelklik op het tabblad 'Voorkeur'.
+* Ga naar het tabblad 'Openen'.
+* Dubbelklik op de opties ‘Enkele mailbox’ of ‘Meerdere mailboxen’.
+* Klik met de rechtermuisknop op de Zimbra-mappen die u wilt importeren.
+* Klik op het tabblad ‘Office 365’ in de beschikbare lijst en voer de vereiste gegevens in.
+* Druk op de optie 'Bestand opslaan'.
+* Klik met de rechtermuisknop op het tabblad ‘OK’.
 
 **Overzicht**
 
