@@ -5,14 +5,23 @@ Zimbra Desktop is een gratis e-mailclient en wordt veel gebruikt door mensen van
 **Hoe Zimbra handmatig naar Gmail te migreren?**
 
 ● Open uw Zimbra Desktop op uw besturingssysteem.
+
 ● Dubbelklik op de knop ‘Voorkeuren’.
+
 ● Klik op het tabblad ‘Accounts’.
+
 ● Ga naar de knop ‘Nieuw account toevoegen’.
+
 ● Klik met de rechtermuisknop op de optie ‘Gmail’.
+
 ● Vul de aanmeldingsgegevens van uw Gmail-account in
+
 ● Schakel nu ‘IMAP’ in uw respectieve Gmail-account in.
+
 ● Dubbelklik op het tabblad ‘Valideren en opslaan’.
+
 ● Klik met de rechtermuisknop op OK.
+
 
 Door de bovengenoemde handmatige stappen te volgen, kunnen de gebruikers Zimbra migreren naar een Gmail-account. We raden onze lezers echter aan om de handmatige methode niet te gebruiken, omdat deze meerdere risico's met zich meebrengt. Zorg ervoor dat u elke stap zorgvuldig volgt en geen fouten maakt.
 
