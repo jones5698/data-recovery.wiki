@@ -32,12 +32,19 @@ Gebruik KDETools Zimbra naar Gmail Converter omdat het bestaat uit meerdere krac
 **Hoe Zimbra naar Gmail te migreren via KDETools Zimbra naar Gmail Converter?**
 
 ● Installeer en download Zimbra naar Gmail Converter op uw systeem.
+
 ● Klik met de rechtermuisknop op het tabblad ‘Bestand selecteren’.
+
 ● Druk op het tabblad ‘Openen’ om door Zimbra-mailboxelementen te bladeren.
+
 ● Druk op het tabblad ‘Gmail’ uit de beschikbare opties.
+
 ● Klik met de rechtermuisknop op de knop ‘Exporteren’.
+
 ● Dubbelklik op de knop ‘Bestemmingspad’.
+
 ● Klik op de optie ‘Berichten filteren’ om items tussen twee bepaalde datums te selecteren.
+
 ● Druk op het tabblad ‘Converteren’.
 
 **Overzicht**
