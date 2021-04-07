@@ -8,13 +8,21 @@ Zimbra to Exchange Converter è la soluzione ideale per esportare file Zimbra su
 **Come esportare i file Zimbra nell'account di Exchange Server?**
 
 ● Scarica, installa ed esegui Zimbra to Exchange Converter sul sistema operativo.
+
 ● Vai al pulsante "Preferenze" dalla scheda Menu.
+
 ● Fare clic sull'opzione "Apri".
+
 ● Ora, fai clic sulle opzioni "Cassetta postale singola" o "Cassetta postale multipla" a seconda delle tue esigenze.
+
 ● Seleziona i file Zimbra che desideri esportare.
+
 ● Dalle opzioni disponibili sullo schermo, selezionare il formato di file in cui si desidera esportare.
+
 ● Sullo schermo verrà visualizzata una finestra a comparsa per salvare il file .tgz nella posizione selezionata.
+
 ● Fare clic sulla scheda "Salva file".
+
 ● Fare clic su "OK".
 
 **Vantaggi dell'utilizzo di Zimbra in Exchange Converter**
@@ -22,7 +30,9 @@ Zimbra to Exchange Converter è la soluzione ideale per esportare file Zimbra su
 L'utilizzo di uno strumento automatizzato affidabile può offrire incredibili vantaggi elencati di seguito:
 
 ● Lo strumento consente all'utente di selezionare più file in una volta sola utilizzando l'opzione "Conversione batch".
+
 ● A differenza del metodo manuale, lo strumento garantisce un risultato del 100%.
+
 ● Ha un'interfaccia user-friendly, quindi se non hai un background tecnico, non dovrai affrontare problemi nell'utilizzo dello strumento.
 
 Come molti di voi già sanno, il metodo manuale può essere un compito noioso e potreste finire per perdere i vostri dati in modo permanente. Ti consigliamo vivamente di optare per uno strumento di terze parti rispetto al metodo manuale poiché è troppo rischioso e richiede tempo.
