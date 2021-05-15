@@ -2,12 +2,12 @@ Zimbra er et populært e-postklientprogram som brukes av mennesker over hele ver
 
 **Fremgangsmåte for å konvertere Zimbra til Outlook via den manuelle måten**
 
-* Åpne Zimbra og gå til alternativet “Preferanse”.
-* Klikk på alternativet “Import og eksport” og gå til kategorien “Avanserte innstillinger”.
-* Velg filene du vil importere, og gå til fanen ‘Eksporter’.
+* Åpne Zimbra og gå til alternativet “**Preferanse**”.
+* Klikk på alternativet “**Import og eksport**” og gå til kategorien “**Avanserte innstillinger**”.
+* Velg filene du vil importere, og gå til fanen ‘**Eksporter**’.
 * En popup-melding vises på skjermen, og deretter lagrer du filene på ønsket sted.
-* Klikk på fanen ‘Lagre fil’.
-* Klikk på ‘OK’.
+* Klikk på fanen ‘**Lagre fil**’.
+* Klikk på ‘**OK**’.
 
 Vi anbefaler at du unngår å bruke den manuelle tilnærmingen, da det kan virke som en enkel prosess, men det er det ikke. Det tar mye tid, og du bør være godt kjent med applikasjonen. Å bruke Zimbra-omformeren er den tryggeste måten å konvertere Zimbra-e-post til Outlook uten å skade dataene.
 
@@ -18,14 +18,14 @@ Vi foreslår at du velger Zimbra-omformer, da det er den tryggeste og mest påli
 **Hvordan konvertere Zimbra til Outlook-format ved å bruke Zimbra til Outlook Converter?**
 
 * Åpne Zimbra til Outlook Converter på datamaskinen.
-* Trykk på 'Innstillinger' -fanen fra 'Meny' -knappen.
-* Gå til 'Åpne' -knappen.
-* Trykk på alternativet 'Enkelt postkasse' eller 'Flere postkasser'.
+* Trykk på 'Innstillinger' -fanen fra '**Meny**' -knappen.
+* Gå til '**Åpne**' -knappen.
+* Trykk på alternativet '**Enkelt postkasse**' eller '**Flere postkasser**'.
 * Velg Zimbra-filene du vil konvertere til Outlook-format.
 * Velg filtypen du vil legge til fra de tilgjengelige alternativene.
 * Lagre Zimbra-filene på datamaskinen.
-* Klikk på "Lagre fil" -fanen.
-* Gå til alternativet 'OK'.
+* Klikk på "**Lagre fil**" -fanen.
+* Gå til alternativet '**OK**'.
 
 Ved å bruke et automatisert verktøy vil brukeren kunne bevege filen trygt til ønsket filformat i motsetning til den manuelle metoden. Forsikre deg om at du velger riktig tredjepartsverktøy for å konvertere Zimbra-filer til Outlook-format.
 
