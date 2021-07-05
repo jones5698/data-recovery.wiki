@@ -1,6 +1,6 @@
 Zimbra est une application client de messagerie populaire utilisée par des personnes du monde entier pour enregistrer leurs données en un seul endroit en toute sécurité. Le client de messagerie populaire gère l'ensemble des éléments de la boîte aux lettres tels que les pièces jointes, les tâches, les calendriers, les dossiers, les calendriers, les notes, les contacts, etc. Cependant, la plupart des utilisateurs recherchent des moyens de [convertir Zimbra en Outlook](https://www.kdetools.com/fr/zimbra/). Ce blog explique en détail comment convertir des fichiers Zimbra aux formats Outlook en quelques étapes seulement sans perdre les données.
 
-**Étapes pour convertir Zimbra en Outlook via la méthode manuelle**
+**Étapes pour convertir Zimbra en Outlook PST via la méthode manuelle**
 
 ● Ouvrez Zimbra et accédez à l'option "Préférences".
 
