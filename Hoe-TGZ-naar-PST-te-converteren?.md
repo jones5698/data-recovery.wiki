@@ -7,16 +7,23 @@ Als je op zoek bent naar een veilige en betrouwbare methode om Zimbra-bestanden 
 **Converteer e-mails van Zimbra**
 
 ● Ga naar het Zimbra-bureaublad op de machine.
+
 ● Klik nu met de rechtermuisknop op de knop 'Importeren en exporteren'.
+
 ● Dubbelklik op de knop ‘Mappen selecteren’ om de gegevens te converteren.
+
 ● Druk op de knop ‘Exporteren’.
+
 ● Klik op het tabblad ‘OK’.
 
 **Beperkingen van het gebruik van de handmatige manier om Zimbra TGZ-bestanden naar Outlook te converteren**
 
 ● De handmatige aanpak is tijdrovend en kost veel tijd om Zimbra-bestanden naar Outlook te converteren.
+
 ● Door de handmatige methode te gebruiken, vergroot de gebruiker de kans op corruptie van de SMTP-header.
+
 ● De gebruiker kan de conversie op de geselecteerde items niet uitvoeren met behulp van de handmatige aanpak.
+
 ● De handmatige aanpak biedt geen garantie voor succesvolle conversie van data.
 
 **Gebruik Zimbra TGZ naar PST Converter om Zimbra-bestand rechtstreeks naar Outlook te converteren**
