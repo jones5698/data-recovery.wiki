@@ -10,11 +10,17 @@ KDETools Zimbra to Outlook Converter adalah pilihan ideal jika pengguna ingin me
 **Ekspor Zimbra Mailbox ke Outlook File Format Via KDETools Zimbra to Outlook Converter**
 
 ● Jalankan KDETools Zimbra to Outlook Converter tingkat lanjut.
+
 ● Sekarang, buka tombol 'Preferensi' dari tab 'Menu'.
+
 ● Tekan opsi 'Buka'.
+
 ● Sekarang, buka opsi ‘Single Mailbox’ atau ‘Multiple Mailbox’.
+
 ● Pilih file Zimbra TGZ yang perlu Anda ekspor ke format file Outlook.
+
 ● Sekarang, simpan file Zimbra pada sistem di lokasi yang diinginkan dengan mengklik tombol 'Simpan File'.
+
 ● Tekan tombol 'OK'.
 
 **Ringkasan**
