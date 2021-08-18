@@ -7,12 +7,19 @@ Pengguna tidak dapat melakukan proses migrasi dari Zimbra ke Exchange Server tan
 Di bagian ini, kami telah mencantumkan langkah-langkah untuk memindahkan email Zimbra ke file TGZ. Pengguna dapat memigrasikan kontak Zimbra, email, buku alamat, kalender, tugas, item tas kerja, dll. ke opsi file Arsip TGZ. Di bawah ini, kami telah mencantumkan langkah-langkahnya:
 
 ● Klik kanan pada tab 'Preferensi'.
+
 ● Buka tombol ‘Impor/Ekspor.
+
 ● Dari tab ‘Ekspor’, klik opsi ‘Ketik sebagai Akun’.
+
 ● Sekarang, klik Folder & Item yang ingin Anda migrasikan.
+
 ● Klik kanan pada tombol 'Migrate'.
+
 ● Dari 'Dialog Box', tekan 'Save file option'.
+
 ● Sekarang, pilih lokasi di sistem Anda untuk menyimpan Arsip TGZ.
+
 ● Klik OK.
 
 Dengan mengikuti langkah-langkah yang disebutkan di atas, pengguna bisa mendapatkan File TGZ dari jalur penyimpanan. Namun, perlu dicatat bahwa pengguna tidak dapat memigrasikan Zimbra TGZ ke Exchange Server secara langsung dan harus memilih alat Zimbra ke Exchange Migration yang terverifikasi. Menggunakan alat otomatis memastikan migrasi 100% dalam waktu singkat dan pengguna tidak akan kehilangan email Zimbra mereka secara permanen.
