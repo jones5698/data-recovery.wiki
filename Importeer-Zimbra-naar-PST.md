@@ -10,12 +10,18 @@ We raden gebruikers aan om te kiezen voor KDETools Zimbra Converter om Zimbra na
 
 **Leer de snelle stappen om Zimbra rechtstreeks naar PST te importeren via Zimbra Converter**
 
-● Voer KDETools Zimbra Converter uit op het systeem.
+● Voer KDETools Zimbra Converter uit op het systeem. 
+
 ● Druk op de optie 'Voorkeur'.
+
 ● Klik met de rechtermuisknop op het tabblad 'Openen'.
+
 ● Druk op de opties ‘Enkele mailbox’ of ‘Meerdere mailbox’.
+
 ● Kies nu de Zimbra-mappen die je wilt importeren.
+
 ● Blader door de Zimbra TGZ-mappen op de geselecteerde locatie.
+
 ● Klik met de rechtermuisknop op ‘OK’.
 
 Door de bovenstaande stappen te volgen, kunnen de gebruikers Zimbra gemakkelijk veilig naar PST importeren. Zorg ervoor dat u kiest voor de software en niet voor de handmatige methode om Zimbra-mailbox naar PST-bestandsindeling te importeren. Het gebruik van een geautomatiseerde tool zorgt voor 100% conversie van data en de gebruikers kunnen data snel en veilig importeren.
