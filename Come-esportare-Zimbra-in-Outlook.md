@@ -10,12 +10,19 @@ KDETools Convertitore da Zimbra a Outlook è l'opzione ideale se un utente desid
 **Esporta la casella di posta Zimbra nel formato file di Outlook tramite KDETools Convertitore da Zimbra a Outlook**
 
 ● Esegui il convertitore avanzato da Zimbra a Outlook di KDETools.
+
 ● Ora, vai al pulsante "Preferenze" dalla scheda "Menu".
+
 ● Premere sull'opzione 'Apri'.
+
 ● Ora, vai all'opzione "Casella postale singola" o "Casella postale multipla".
+
 ● Seleziona i file Zimbra TGZ che devi esportare nel formato file di Outlook.
+
 ● Ora, salva i file Zimbra sul sistema nella posizione desiderata facendo clic sul pulsante "Salva file".
+
 ● Premere il pulsante "OK".
+
 
 **Riepilogo**
 
