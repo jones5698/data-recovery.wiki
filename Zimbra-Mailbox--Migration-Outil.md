@@ -7,12 +7,19 @@ La plupart d'entre vous savent déjà que le client de messagerie Zimbra peut ê
 Dans cette section, nous avons mentionné en détail les étapes manuelles pour exporter la boîte aux lettres Zimbra vers PST. Nous vous suggérons fortement de suivre attentivement chaque étape car une erreur peut entraîner la perte de données et la corruption. Nous recommandons à nos lecteurs d'opter pour un outil de migration de boîte aux lettres Zimbra gratuit, car c'est l'un des meilleurs moyens d'exporter la boîte aux lettres Zimbra vers PST.
 
 ● Ouvrez et exécutez Zimbra Desktop sur votre système d'exploitation.
+
 ● Maintenant, double-cliquez sur l'option « Préférence » à partir du bouton « Menu ».
+
 ● Ensuite, cliquez sur l'option « Importer et exporter ».
+
 ● Cliquez avec le bouton droit sur l'option « Paramètres avancés » et choisissez la boîte aux lettres Zimbra que vous devez exporter vers PST.
+
 ● Double-cliquez sur le bouton « Exporter ».
+
 ● Cliquez sur le bouton « Enregistrer le fichier ».
+
 ● Appuyez sur l'option « OK ».
+
 
 Une fois que vous avez mis en œuvre les étapes mentionnées ci-dessus, vous pouvez exporter la boîte aux lettres Zimbra vers PST en utilisant la méthode manuelle. Nous avertissons fortement nos lecteurs et leur suggérons d'éviter de mettre en œuvre les étapes ci-dessus car il s'agit d'un processus trop risqué et long qui ne garantit pas un processus complet et réussi.
 
@@ -23,8 +30,11 @@ Si vous recherchez une méthode directe pour exporter Zimbra vers PST, de nombre
 **Une liste des fonctionnalités puissantes de l'outil gratuit de migration de boîte aux lettres Zimbra :**
 
 ● Conversion par lots : en utilisant l'outil gratuit de migration de boîtes aux lettres Zimbra, un utilisateur peut accélérer le processus de conversion car les utilisateurs peuvent sélectionner des éléments de boîte aux lettres Zimbra en vrac à la fois et gagner du temps.
+
 ● Conversion sélective : utilisez le logiciel avancé pour exporter uniquement les éléments sélectifs de la boîte aux lettres Zimbra vers PST et économiser votre temps de manière significative.
+
 ● Services d'assistance technique gratuits : obtenez des services techniques gratuits sans payer de frais supplémentaires si vous rencontrez un problème lors de l'exportation des données de Zimbra vers PST.
+
 
 **Sommaire**
 
