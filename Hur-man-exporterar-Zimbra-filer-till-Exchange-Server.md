@@ -8,13 +8,13 @@ KDETools Zimbra to Exchange Converter är den perfekta lösningen för att expor
 
 **Hur exporterar jag Zimbra-filer till Exchange Server-konto?**
 
-● Ladda ner, installera och kör KDETools Zimbra till Exchange Converter på operativsystemet.
+● Ladda ner, installera och kör KDETools **Zimbra till Exchange Converter** på operativsystemet.
 
-● Gå till knappen "Inställningar" på fliken Meny.
+● Gå till knappen "**Inställningar**" på fliken Meny.
 
-● Klicka på alternativet "Öppna".
+● Klicka på alternativet "**Öppna**".
 
-● Klicka nu på alternativet ”Enkel brevlåda” eller ”Flera brevlådor” beroende på ditt behov.
+● Klicka nu på alternativet ”Enkel brevlåda” eller ”**Flera brevlådor**” beroende på ditt behov.
 
 ● Välj de Zimbra-filer som du vill exportera.
 
@@ -22,9 +22,9 @@ KDETools Zimbra to Exchange Converter är den perfekta lösningen för att expor
 
 ● Ett popup-fönster visas på skärmen för att spara .tgz-filen på den valda platsen.
 
-● Klicka på fliken "Spara fil".
+● Klicka på fliken "**Spara fil**".
 
-● Klicka på ”OK”.
+● Klicka på ”**OK**”.
 
 
 **Fördelar med att använda Zimbra till Exchange Converter**
@@ -32,7 +32,7 @@ KDETools Zimbra to Exchange Converter är den perfekta lösningen för att expor
 Att använda ett pålitligt automatiserat verktyg kan erbjuda otroliga fördelar som anges nedan:
 
 
-● Verktyget låter användaren välja flera filer på en gång genom att använda alternativet ”Batchkonvertering”.
+● Verktyget låter användaren välja flera filer på en gång genom att använda alternativet ”**Batchkonvertering**”.
 
 ● Till skillnad från den manuella metoden säkerställer verktyget ett 100% resultat.
 
