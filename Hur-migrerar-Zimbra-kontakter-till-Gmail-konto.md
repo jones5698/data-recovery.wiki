@@ -6,15 +6,15 @@ Som du redan är medveten om att en användare kan få åtkomst till Zimbra Desk
 
 En användare måste först migrera Zimbra-e-postmeddelanden till TGZ-filer genom att följa nedanstående steg:
 
-● Gå till alternativet "Inställningar".
+● Gå till alternativet "**Inställningar**".
 
-● Högerklicka nu på fliken ”Importera/exportera”.
+● Högerklicka nu på fliken ”**Importera/exportera**”.
 
-● Klicka sedan på fliken "Konto" från knappen "Exportera".
+● Klicka sedan på fliken "**Konto**" från knappen "Exportera".
 
-● Dubbelklicka på alternativet "Exportera".
+● Dubbelklicka på alternativet "**Exportera**".
 
-● Från "Dialogrutan" dubbelklickar du på fliken "Spara fil".
+● Från "Dialogrutan" dubbelklickar du på fliken "**Spara fil**".
 
 ● Bläddra till platsen för att lagra exporterade TGZ -objekt.
 
@@ -25,23 +25,23 @@ När användaren har slutfört de ovan nämnda extraktionsstegen måste de anvä
 
 Användarna måste först migrera Zimbra -kontakter till vCard -filtyp eftersom det säkerställer en enkel migreringsprocess från Zimbra till Gmail -konto.
 
-● Starta “KDETools Zimbra Converter.
+● Starta “**KDETools Zimbra Converter**.
 
-● Högerklicka på fliken "TGZ-fil".
+● Högerklicka på fliken "**TGZ-fil**".
 
-● Tryck på fliken "Kontakter" och klicka på alternativet "vCard".
+● Tryck på fliken "Kontakter" och klicka på alternativet "**vCard**".
 
 ● Bläddra bland objekten på den valda platsen och spara objekten.
 
-● Högerklicka på fliken "Konvertera nu".
+● Högerklicka på fliken "**Konvertera nu**".
 
 ● När Zimbra -kontaktobjekten har migrerats till vCard -format öppnar du och öppnar ditt Gmail -konto.
 
-● Klicka på fliken “Kontakter”.
+● Klicka på fliken “**Kontakter**”.
 
-● Tryck på fliken ”Importera”.
+● Tryck på fliken ”**Importera**”.
 
-● Dubbelklicka på fliken “vCard-fil”.
+● Dubbelklicka på fliken “**vCard-fil**”.
 
 ● Klicka på OK.
 
@@ -52,21 +52,21 @@ Användarna måste först migrera Zimbra -kontakter till vCard -filtyp eftersom 
 
 ● Högerklicka på fliken "TGZ-fil".
 
-● Tryck på knappen "Kalendrar" och klicka på alternativet "ICS eller vCal".
+● Tryck på knappen "**Kalendrar**" och klicka på alternativet "**ICS eller vCal**".
 
 ● Bläddra bland de valda objekten på önskad plats och spara objekten.
 
-● Högerklicka på knappen "Konvertera nu".
+● Högerklicka på knappen "**Konvertera nu**".
 
 ● Tryck på fliken https://calendar.google.com.
 
-● Högerklicka på alternativet "Inställningar".
+● Högerklicka på alternativet "**Inställningar**".
 
-● Välj alternativet “Kalendrar”.
+● Välj alternativet “**Kalendrar**”.
 
-● Dubbelklicka på knappen "Importera kalender".
+● Dubbelklicka på knappen "**Importera kalender**".
 
-● Tryck på "Välj filalternativ".
+● Tryck på "**Välj filalternativ**".
 
 ● Klicka på OK.
 
