@@ -11,12 +11,19 @@ Det anbefales at vælge KDETools Zimbra til Outlook-konverter for at migrere Zim
 **Migrer Zimbra TGZ-filer til Outlook ved at bruge KDETools Zimbra til Outlook Converter**
 
 ● Download, installer og kør KDETools Zimbra til Exchange Converter på din computer.
+
 ● Klik på fanen 'Preference' fra menuknappen.
+
 ● Klik på fanen 'Åbn'.
+
 ● Vælg de Zimbra TGZ-filer, som du ønsker at migrere.
+
 ● Fra de tilgængelige indstillinger, der vises på skærmen, skal du vælge det filformat, du vil migrere.
+
 ● Gem nu .tgz-filen på den valgte placering.
+
 ● Klik på knappen 'Gem fil'.
+
 ● Klik på fanen 'OK'.
 
 De fleste brugere begår den almindelige fejl at bruge den manuelle metode til at migrere Zimbra-filer til Outlook. Det anbefales at vælge et pålideligt og professionelt automatiseret værktøj til at migrere Zimbra-filer til Outlook-filformat. Brug af avanceret software sikrer sikkerhed og migrering af filer uden at miste nogen data.
