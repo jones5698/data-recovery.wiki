@@ -9,10 +9,15 @@ De Zimbra naar Gmail-converter heeft een reeks krachtige functies waarmee de geb
 **Stappen Ken een snelle en veilige oplossing om Zimbra naar Gmail te exporteren**
 
 ● Download, installeer en voer de KDETools Zimbra naar Gmail-converter op uw systeem uit.
+
 ● Klik met de rechtermuisknop op de Zimbra-bestanden door op het tabblad ‘Bestanden toevoegen en mappen toevoegen’ te klikken.
+
 ● Dubbelklik op de knop ‘Exporteren’.
+
 ● Selecteer de ‘Gmail’ optie uit de overige opties die op het scherm worden weergegeven.
+
 ● Vul de juiste gegevens van uw respectieve Gmail-account in.
+
 ● Druk op het tabblad ‘Converteren’.
 
 **Samenvatting**
