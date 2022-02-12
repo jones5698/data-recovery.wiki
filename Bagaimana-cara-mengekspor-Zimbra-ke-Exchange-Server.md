@@ -11,19 +11,19 @@ Jika Anda mencari cara yang aman untuk mengekspor Zimbra Mail ke Exchange Server
 
 ● Mulai Zimbra to Outlook Converter tingkat lanjut.
 
-● Buka tab 'Preferensi' dari tombol 'Menu'.
+● Buka tab '**Preferensi**' dari tombol 'Menu'.
 
-● Buka opsi 'Buka'.
+● Buka opsi '**Buka**'.
 
-● Buka tab 'Kotak Surat Tunggal' atau 'Kotak Surat Banyak'.
+● Buka tab '**Kotak Surat Tunggal**' atau '**Kotak Surat Banyak**'.
 
 ● Sekarang, pilih dengan hati-hati file Zimbra yang ingin Anda ekspor ke Exchange Server.
 
-● Klik pada tab 'Exchange Server' dan isi nama pengguna dan kata sandi Anda.
+● Klik pada tab '**Exchange Server**' dan isi nama pengguna dan kata sandi Anda.
 
-● Simpan file Zimbra dengan mengklik tab 'Simpan File'.
+● Simpan file Zimbra dengan mengklik tab '**Simpan File**'.
 
-● Klik pada tombol 'OK'.
+● Klik pada tombol '**OK**'.
 
 **Ringkasan**
 
