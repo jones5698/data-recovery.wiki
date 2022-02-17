@@ -5,7 +5,7 @@ Banyak klien Zimbra sering mencari cara yang andal untuk mengekspor Zimbra Mail 
 **Pelajari Cara Aman untuk Mengekspor Surat Zimbra ke Exchange Server**
 
 Jangan pernah berpikir untuk menggunakan pendekatan manual karena Anda hanya akan meningkatkan kemungkinan kehilangan data dan merusaknya. Metode manual tidak memastikan hasil yang positif, jadi kami menyarankan Anda menghindari penggunaannya. Kami menyarankan Anda memilih perangkat lunak karena itu akan membuat proses konversi menjadi tugas yang sederhana dan Anda tidak perlu khawatir akan merusak data dalam proses tersebut.
-Jika Anda mencari cara yang aman untuk mengekspor Zimbra Mail ke Exchange Server, KDETools Zimbra ke Outlook Converter adalah solusinya. Perangkat lunak serbaguna ini dapat dengan mudah memigrasi file Zimbra ke lebih dari 15 aplikasi klien email dengan aman.
+Jika Anda mencari cara yang aman untuk mengekspor Zimbra Mail ke Exchange Server, KDETools Zimbra ke Exchange Server Converter adalah solusinya. Perangkat lunak serbaguna ini dapat dengan mudah memigrasi file Zimbra ke lebih dari 15 aplikasi klien email dengan aman.
 
 **Ekspor Kotak Surat Zimbra ke Server Exchange Melalui Zimbra ke Konverter Outlook**
 
