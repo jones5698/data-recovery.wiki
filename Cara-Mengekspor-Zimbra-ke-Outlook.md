@@ -5,7 +5,7 @@ Hindari memilih metode manual karena membutuhkan banyak waktu dan dalam beberapa
 
 **Zimbra ke Outlook Converter: Ekspor Kotak Surat Zimbra ke Outlook**
 
-KDETools Zimbra to Outlook Converter adalah pilihan ideal jika pengguna ingin mengekspor item Zimbra Mailbox ke Outlook. Perangkat lunak ini terdiri dari algoritme canggih yang memungkinkan pengguna untuk memindahkan elemen Zimbra Mailbox mereka ke berbagai jenis file seperti PST, NSF, HTML, EML, MSG, Gmail, MBOX, OLM, PDF, EMLX, vCal, vCard, Exchange Server, Office 365, dan lain-lain.
+KDETools Zimbra to Outlook Converter adalah pilihan ideal jika pengguna ingin mengekspor item Zimbra ke Outlook. Perangkat lunak ini terdiri dari algoritme canggih yang memungkinkan pengguna untuk memindahkan elemen Zimbra Mailbox mereka ke berbagai jenis file seperti PST, NSF, HTML, EML, MSG, Gmail, MBOX, OLM, PDF, EMLX, vCal, vCard, Exchange Server, Office 365, dan lain-lain.
 
 **Ekspor Zimbra Mailbox ke Outlook File Format Via KDETools Zimbra to Outlook Converter**
 
