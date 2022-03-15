@@ -30,7 +30,9 @@ KDETools Zimbra to Exchange Converter è la soluzione ideale per esportare file 
 L'utilizzo di uno strumento automatizzato affidabile può offrire incredibili vantaggi elencati di seguito:
 
 ● Lo strumento consente all'utente di selezionare più file in una volta utilizzando l'opzione "Conversione batch".
+
 ● A differenza del metodo manuale, lo strumento garantisce un risultato del 100%.
+
 ● Ha un'interfaccia intuitiva, quindi se non hai un background tecnico, non dovrai affrontare problemi nell'utilizzo dello strumento.
 
 Poiché molti di voi già sanno che il metodo manuale può essere un compito noioso e potresti finire per perdere i tuoi dati in modo permanente. Ti consigliamo vivamente di optare per uno strumento di terze parti rispetto al metodo manuale poiché è troppo rischioso e richiede tempo.
