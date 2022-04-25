@@ -46,4 +46,4 @@ Alat migrasi terverifikasi memungkinkan pengguna untuk melakukan migrasi batch m
 
 Blog ini mengulas metode aman untuk melakukan migrasi Zimbra ke Office 365 dengan cepat dan kami juga telah membahas langkah-langkah awal migrasi Zimbra ke Office 365 agar prosesnya tidak merepotkan bagi pembaca kami.
 
-**_Membaca Lagi:_** [https://www.kdetools.com/zimbra/office-365.html](https://www.kdetools.com/zimbra/office-365.html)
+**Coba versi demo gratis:** [https://www.kdetools.com/dl/demo-kdetools-zimbra2outlook.exe](https://www.kdetools.com/dl/demo-kdetools-zimbra2outlook.exe)
