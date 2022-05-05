@@ -45,4 +45,4 @@ De nombreux utilisateurs se demandent souvent s'il est possible de convertir NSF
 
 L'utilisateur peut [convertir NSF en PST](https://www.kdetools.com/nsf-to-pst-converter.html) utilisant un outil tiers. Nous vous suggérons d'opter pour KDETools NSF to PST Converter pour extraire les données du format NSF vers le type de fichier PST dans un court laps de temps sans compromettre la sécurité des données. Il s'agit d'une autre méthode pour convertir des fichiers du format NSF au format PST en toute sécurité. L'utilisateur peut sélectionner le dossier qu'il souhaite convertir au lieu de choisir l'ensemble des éléments de la boîte aux lettres. Nous vous suggérons de ne pas opter pour la méthode manuelle et d'utiliser le logiciel tiers pour convertir les fichiers de type NSF en PST.
 
-**Lis Suite:** [https://www.kdetools.com/nsf-to-pst-converter.html](https://www.kdetools.com/nsf-to-pst-converter.html)
+**Lis Suite:**  [https://www.kdetools.com/dl/demo-nsf2pst.exe](https://www.kdetools.com/dl/demo-nsf2pst.exe)
