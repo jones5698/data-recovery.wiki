@@ -22,7 +22,9 @@ Dengan mengikuti langkah-langkah manual di atas, pengguna dapat mengekspor file 
 **3 Alasan Umum Mengapa Pengguna Mengekspor File Zimbra ke Office 365**
 
 ● Pengguna dapat mengakses file yang dilindungi sandi, rusak, dan rusak di Office 365.
+
 ● Sebagian besar pengguna ingin menghindari kesalahan file Zimbra sehingga mereka beralih ke Office 365.
+
 ● Pengguna ingin menggunakan media yang aman untuk menyimpan item mereka sehingga mereka beralih ke Office 365.
 
 **KDETOOLS Zimbra ke Office 365 Converter: Metode Langsung untuk Mengekspor File Zimbra di Office 365**
