@@ -4,11 +4,17 @@ Apakah Anda mencari solusi cepat dan aman tentang cara mengekspor Zimbra ke Offi
 **Langkah-langkah Cara Mengekspor Zimbra di Office 365 Dengan Menggunakan Metode 'Import And Export Wizard'**
 
 ● Instal Outlook di mesin Anda.
+
 ● Tekan opsi 'File'.
+
 ● Klik kanan pada tab 'Impor dan Ekspor'.
+
 ● Tekan tombol 'Ekspor ke File'.
+
 ● Sekarang, klik tab ‘File Office 365’.
+
 ● Tekan pada kotak centang dengan tombol 'Sertakan Subfolder'.
+
 ● Tekan pada tab 'Selesai'.
 
 Dengan mengikuti langkah-langkah manual di atas, pengguna dapat mengekspor file Zimbra ke Office 365. Penting untuk menghindari melewatkan atau mengeksekusi langkah yang salah karena kesalahan apa pun dapat menyebabkan hilangnya data dan kerusakan. Metode manual tidak dapat mengekspor lebih dari 2 GB file Zimbra di Office 365 jadi kami menyarankan pembaca kami untuk menggunakan Pengonversi Zimbra ke Office 365 yang andal dan profesional untuk mengekspor file Zimbra ke Office 365.
