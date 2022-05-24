@@ -1,6 +1,6 @@
 
 
-Zimbra diakses oleh banyak pengguna dari seluruh dunia untuk mengelola email mereka dan menyimpan data penting. Namun, beberapa pengguna merasa tugas yang menantang untuk menggunakan desktop Zimbra karena mereka merasa sulit untuk digunakan. Blog ini berisi detail tentang cara mengonversi Zimbra ke akun Office 365 dengan menggunakan alat pihak ketiga dan cara manual. Jangan membuat kesalahan umum dan besar dalam menggunakan metode manual untuk melakukan konversi data dari Zimbra ke Office 365.
+Zimbra diakses oleh banyak pengguna dari seluruh dunia untuk mengelola email mereka dan menyimpan data penting. Namun, beberapa pengguna merasa tugas yang menantang untuk menggunakan desktop Zimbra karena mereka merasa sulit untuk digunakan. Blog ini berisi detail tentang cara mengonversi Zimbra ke akun Office 365 dengan menggunakan alat pihak ketiga dan cara manual. Jangan membuat kesalahan umum dan besar dalam menggunakan metode manual untuk melakukan konversi Zimbra ke Office 365.
 
 **Metode Manual untuk Mengonversi Zimbra ke Office 365**
 
