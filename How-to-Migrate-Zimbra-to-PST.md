@@ -2,7 +2,7 @@
 
 Most users from all over the world use Zimbra to send and store their emails, calendars, folders, contacts, subfolders, tasks, and etc. However, not all users are able to understand the interface and features of Zimbra as they find it a challenging task to handle it so they look for ways on how to [migrate Zimbra to PST](https://www.kdetools.com/zimbra/). This blog discusses a quick and safe method to implement the migration process in no time.
 
-**Migrate Zimbra to PST Format Via the Manual Method:  **
+**Migrate Zimbra to PST Format Via the Manual Method:**
 
 ● Open the Zimbra application on your machine. 
 
