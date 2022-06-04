@@ -1,4 +1,4 @@
-De e-mailtoepassing van Zimbra biedt veel functies waarmee de gebruiker zijn notities, agenda's, contacten, mappen en dergelijke kan verwerken. Het is ongetwijfeld een van de meest populaire e-mailtoepassingen waarmee de gebruiker meerdere accounts veilig kan verwerken, maar de meeste gebruikers zijn op zoek naar manieren om Zimbra naar Office 365 te migreren. Deze blog geeft uitleg over de veiligste manier om Zimbra-bestanden naar een Office 365-account te migreren.
+De e-mailtoepassing van Zimbra biedt veel functies waarmee de gebruiker zijn notities, agenda's, contacten, mappen en dergelijke kan verwerken. Het is ongetwijfeld een van de meest populaire e-mailtoepassingen waarmee de gebruiker meerdere accounts veilig kan verwerken, maar de meeste gebruikers zijn op zoek naar manieren om Zimbra naar Office 365 te migreren. Deze blog geeft uitleg over de veiligste manier om Zimbra naar een Office 365-account te migreren.
 
 **Waarom kan de handmatige manier niet worden gebruikt om Zimbra naar Office 365 te migreren?**
 
