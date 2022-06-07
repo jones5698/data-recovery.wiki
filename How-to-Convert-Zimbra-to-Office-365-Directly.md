@@ -11,13 +11,21 @@ As you know that the users cannot implement the manual way to convert Zimbra to 
 **Steps to Convert Zimbra to Office 365 via Zimbra to Office 365 Converter**  
 
 * Start Zimbra to Office 365 Converter on your machine.
+
 * Press on the 'Preference' tab. 
+
 * Double-click on the 'Open' tab.
+
 * Click on ‘Single Mailbox’ or ‘Multiple Mailbox’ buttons. 
+
 * Click on the Zimbra items that you wish to convert.
+
 * Double-click on the ‘Office 365’ button from the available options and fill the necessary details.
+
 * Click on the 'Save File' tab.
+
 * Press on the ‘OK’ button.
+
 
 **Summary**
 
