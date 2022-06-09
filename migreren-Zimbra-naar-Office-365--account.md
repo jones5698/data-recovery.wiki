@@ -23,7 +23,7 @@ We raden u aan te kiezen voor KDETools [Zimbra-converter](https://www.kdetools.c
 ● Klik op het tabblad ‘Converteren’.
 
 
-Als je op zoek bent naar een betrouwbare en veilige manier om een ​​veilige conversie van Zimbra-bestanden naar Office 365-account uit te voeren, kies dan voor de beste Zimbra-converter die zorgt voor een veilige bestandsconversie zonder de mappenstructuur en e-mailmetadata te wijzigen.
+Als je op zoek bent naar een betrouwbare en veilige manier om een ​​veilige conversie van Zimbra-bestanden naar Office 365-account uit te voeren, kies dan voor de beste Zimbra converter die zorgt voor een veilige bestandsconversie zonder de mappenstructuur en e-mailmetadata te wijzigen.
 
 **Samenvatting**
 
