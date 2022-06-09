@@ -30,7 +30,7 @@ Stai cercando un modo affidabile per convertire i file Zimbra in Outlook? Se sì
 
 **Usa KDETools Zimbra TGZ to PST Converter per convertire i file Zimbra in formato Outlook**
 
-KDETools Zimbra TGZ To PST Converter è la scelta ideale per convertire i file Zimbra in formato Outlook. Utilizzando il software, l'utente può eseguire una conversione sicura dei dati da Zimbra al formato PST senza danneggiare i dati. L'utente può convertire i file Zimbra in diversi tipi di file come PDF, HTML, PST, MSG, EML, EMLX, ecc. L'utente può facilmente dividere il file risultante per dimensione, data e cartella.
+KDETools Zimbra TGZ in PST Converter è la scelta ideale per convertire i file Zimbra in formato Outlook. Utilizzando il software, l'utente può eseguire una conversione sicura dei dati da Zimbra al formato PST senza danneggiare i dati. L'utente può convertire i file Zimbra in diversi tipi di file come PDF, HTML, PST, MSG, EML, EMLX, ecc. L'utente può facilmente dividere il file risultante per dimensione, data e cartella.
 
 **Riepilogo**
 
