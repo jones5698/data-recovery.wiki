@@ -6,28 +6,47 @@ Wie Sie wissen, gibt es viele E-Mail-Client-Anwendungen, die zum Speichern ihrer
 Befolgen Sie die Schritte zum Importieren von Zimbra-Kontakten in Outlook, indem Sie die unten aufgeführten Schritte ausführen:
 
 ● Öffnen Sie den Zimbra-Desktop auf Ihrem System.
+
 ● Klicken Sie mit der rechten Maustaste auf die Option Einstellungen.
+
 ● Gehen Sie nun auf die Registerkarte „Import/Export“ und klicken Sie auf die Schaltfläche „Kontakte“.
+
 ● Doppelklicken Sie auf die Option „Kontokontakte“.
+
 ● Drücken Sie auf die Registerkarte „E-Mail-Kontakte“.
+
 ● Doppelklicken Sie auf die Schaltfläche „Exportieren“.
+
 ● Kontakte speichern „E-Mail-Kontakte“ als „.csv“.
 
 **Sobald Sie Kontakte aus Zimbra importiert haben, müssen die Benutzer Kontakte aus Zimbra in das Outlook-Dateiformat verschieben.**
 
 ● Starten Sie Microsoft Outlook auf dem System.
+
 ● Klicken Sie mit der rechten Maustaste auf die Option „Dateimenü“.
+
 ● Doppelklicken Sie auf die Registerkarte „Öffnen & Exportieren“.
+
 ● Gehen Sie zur Option „Importieren/Exportieren“.
+
 ● Klicken Sie auf die Registerkarte „Aus anderem Programm importieren“.
+
 ● Klicken Sie auf die Schaltfläche „Weiter“.
+
 ● Drücken Sie auf die Registerkarte „Comma Separated Values“.
+
 ● Klicken Sie mit der rechten Maustaste auf die Schaltfläche „Weiter“.
+
 ● Wählen Sie Dateien aus, die Sie aus Zimbra importieren möchten.
+
 ● Wählen Sie nun die Kontaktelemente aus.
+
 ● Klicken Sie mit der rechten Maustaste auf die Option „Benutzerdefiniert“.
+
 ● Ziehen Sie die CSV-Datei nach Outlook.
+
 ● Klicken Sie auf OK.
+
 ● Klicken Sie mit der rechten Maustaste auf „Fertig stellen“.
 
 Wir fordern unsere Leser auf jeden Fall auf, den manuellen Prozess zu vermeiden, da jeder einzelne Fehler zu Datenverlust führen und sogar den gesamten Kontaktordner beschädigen kann. Machen Sie nicht den häufigen Fehler, die manuelle Methode zum Importieren von Kontakten aus Zimbra in Outlook zu implementieren, da dies nicht sicher ist und keine Garantie für eine erfolgreiche Datenkonvertierung bietet. Wir empfehlen die Verwendung eines sicheren und professionellen Tools eines Drittanbieters, um Kontakte von Zimbra nach Outlook zu importieren, da dies ohne technisches Fachwissen eine entmutigende Aufgabe sein kann.
