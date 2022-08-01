@@ -9,12 +9,19 @@ We raden onze lezers aan te kiezen voor een veilige methode en niet de handmatig
 **Converteer Zimbra Mail naar Office 365 via KDETools Zimbra naar Outlook Converter**
 
 ● Voer de geavanceerde KDETools Zimbra naar Outlook Converter uit op uw computer.
+
 ● Dubbelklik op de knop 'Voorkeur'.
+
 ● Ga naar het tabblad 'Openen'.
+
 ● Druk op de opties 'Enkele mailbox' of 'Meerdere mailboxen', afhankelijk van uw behoefte.
+
 ● Selecteer nu de Zimbra TGZ-bestanden die je wilt overzetten naar een Office 365-account.
+
 ● Kies vervolgens het tabblad 'Office 365' uit de beschikbare lijst die op uw scherm wordt weergegeven.
+
 ● Blader nu door de Zimbra-bestanden op de gewenste locatie en sla deze op door op de knop 'Bestand opslaan' te klikken.
+
 ● Dubbelklik op het tabblad ‘OK’.
 
 **Waarom zouden gebruikers KDETools Zimbra naar Outlook Converter moeten gebruiken in plaats van de handmatige methode?**
