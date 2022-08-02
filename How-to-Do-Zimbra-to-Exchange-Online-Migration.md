@@ -7,7 +7,7 @@ There are multiple users looking out for a reliable solution to do [Zimbra to Ex
 
 **Know-How to Do a Safe and Quick Zimbra to Exchange Online Migration**
 
-If you are looking for a quick and direct method to do Zimbra to Exchange Online migration, then many experts recommend using KDETools Zimbra to Exchange Migration tool. The verified migration tool is equipped with a wide range of powerful features that allows its users to either do selective or bulk migration from Zimbra to Exchange Online safely. The tool can be used to do Zimbra to Exchange Online migration directly without installing Zimbra desktop on your system. 
+If you are looking for a quick and direct method to do Zimbra to Exchange Online migration, then many experts recommend using KDETools Zimbra to Exchange Server Migration tool. The verified migration tool is equipped with a wide range of powerful features that allows its users to either do selective or bulk migration from Zimbra to Exchange Online safely. The tool can be used to do Zimbra to Exchange Online migration directly without installing Zimbra desktop on your system. 
 
 **Know Quick Steps to do Zimbra to Exchange Online Migration Via KDETools Zimbra to Exchange Server Migration Tool**
 
