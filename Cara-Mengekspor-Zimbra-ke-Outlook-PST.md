@@ -27,4 +27,4 @@ KDETools Zimbra to Outlook Converter adalah pilihan ideal jika pengguna ingin me
 
 Di blog ini, kita telah membahas mengapa mengekspor item kotak surat Zimbra ke Outlook melalui metode manual bukanlah pilihan yang tepat. Kami menyarankan Anda memilih alat pihak ketiga untuk menjalankan konversi data dari Zimbra ke Outlook.
 
-**Unduh versi demo gratis: ** [https://www.kdetools.com/dl/demo-kdetools-zimbra2outlook.exe](https://www.kdetools.com/dl/demo-kdetools-zimbra2outlook.exe)
+**Unduh versi demo gratis:** [https://www.kdetools.com/dl/demo-kdetools-zimbra2outlook.exe](https://www.kdetools.com/dl/demo-kdetools-zimbra2outlook.exe)
