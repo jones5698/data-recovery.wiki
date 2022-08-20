@@ -21,8 +21,11 @@ Vous cherchez un moyen fiable de convertir des fichiers Zimbra en Outlook ? Si o
 **Limitations de l'utilisation de la méthode manuelle**
 
 ● La méthode manuelle prend beaucoup de temps et c'est une tâche compliquée.
+
 ● En utilisant l'approche manuelle, l'utilisateur augmente les risques de corruption de l'en-tête SMTP des données.
+
 ● L'utilisateur ne peut pas convertir les fichiers sélectionnés en utilisant la méthode manuelle.
+
 ● La méthode manuelle n'assure pas une garantie du résultat et l'utilisateur peut finir par corrompre l'intégralité des fichiers.
 
 **Utilisez KDETools Zimbra TGZ to PST Converter pour convertir les fichiers Zimbra au format Outlook**
