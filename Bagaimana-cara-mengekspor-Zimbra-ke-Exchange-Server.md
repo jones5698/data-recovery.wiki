@@ -29,4 +29,4 @@ Jika Anda mencari cara yang aman untuk mengekspor Zimbra Mail ke Exchange Server
 
 Di blog ini, kami telah membahas cara aman untuk mengekspor file Zimbra ke Exchange Server secara langsung dengan menggunakan alat pihak ketiga. Pilih perangkat lunak aman yang menjamin hasil 100% karena Anda mungkin akan kehilangan data selamanya.
 
-**Baca baca Lebih:** [https://www.kdetools.com/blog/how-to-migrate-zimbra-to-exchange-server.html](https://www.kdetools.com/blog/how-to-migrate-zimbra-to-exchange-server.html)
+**Baca baca Lebih:** [https://www.kdetools.com/dl/demo-kdetools-zimbra2outlook.exe](https://www.kdetools.com/dl/demo-kdetools-zimbra2outlook.exe)
