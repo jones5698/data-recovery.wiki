@@ -25,4 +25,4 @@ KDETools Zimbra to Gmail converter memiliki serangkaian fitur canggih yang memun
 Blog ini menyebutkan solusi aman dan cepat untuk mengekspor Zimbra ke Gmail. Temukan pendekatan aman dan ekspor item kotak surat Zimbra ke Gmail tanpa menghapus dan mengubah hierarki folder.
 
 
-**Membaca Lagi:** [https://www.kdetools.com/zimbra/gmail/](https://www.kdetools.com/zimbra/gmail/)
+**unduh versi demo gratis::** [https://www.kdetools.com/dl/demo-kdetools-zimbra2outlook.exe](https://www.kdetools.com/dl/demo-kdetools-zimbra2outlook.exe)
