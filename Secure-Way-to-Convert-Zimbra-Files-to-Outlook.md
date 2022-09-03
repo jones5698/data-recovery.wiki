@@ -1,6 +1,6 @@
 
 
-Do you want to convert Zimbra files to Outlook? If yes, then continue reading the blog as we have discussed the ways to convert Zimbra files to Outlook by using [Zimbra to PST Converter](https://www.kdetools.com/zimbra/). Zimbra is a popular desktop client application that facilitates the user to handle the mailbox items safely, however, users still prefer to use Outlook as the users face an issue while synchronizing the data and Zimbra performs slowly
+Do you want to convert Zimbra files to Outlook? If yes, then continue reading the blog as we have discussed the ways to convert Zimbra files to Outlook by using [Zimbra to Outlook Converter](https://www.kdetools.com/zimbra/). Zimbra is a popular desktop client application that facilitates the user to handle the mailbox items safely, however, users still prefer to use Outlook as the users face an issue while synchronizing the data and Zimbra performs slowly
 
 **Convert Zimbra Files to Outlook Via the Manual Steps**
 
