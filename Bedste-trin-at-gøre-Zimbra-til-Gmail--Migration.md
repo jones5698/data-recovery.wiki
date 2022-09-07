@@ -73,7 +73,7 @@ Sørg for, at du bruger et professionelt Zimbra til Gmail-migreringsværktøj ti
 
 **Resumé**
 
-__I denne blog har vi nævnt en måde, hvordan man kan migrere Zimbra-kontakter, e-mails og kalendere til Gmail-konto sikkert og hurtigt. Find ud af, hvilken professionel løsning du skal bruge til at migrere Zimbra-kontakter, e-mails og kalendere til din Gmail-konto på ingen tid.__
+I denne blog har vi nævnt en måde, hvordan man kan migrere Zimbra-kontakter, e-mails og kalendere til Gmail-konto sikkert og hurtigt. Find ud af, hvilken professionel løsning du skal bruge til at migrere Zimbra-kontakter, e-mails og kalendere til din Gmail-konto på ingen tid.
 
 
 **Download gratis demoversion:** [https://www.kdetools.com/dl/demo-kdetools-zimbra2outlook.exe](https://www.kdetools.com/dl/demo-kdetools-zimbra2outlook.exe)
