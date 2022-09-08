@@ -5,11 +5,17 @@ De meeste gebruikers van over de hele wereld gebruiken Zimbra om hun e-mails, ag
 **Migreer Zimbra naar PST-formaat via de handmatige methode:**
 
 ● Open de Zimbra-applicatie op je computer.
+
 ● Dubbelklik op de knop ‘Voorkeur’.
+
 ● Druk op de optie ‘Exporteren of Importeren’.
+
 ● Dubbelklik op de optie ‘Geavanceerde instellingen’.
+
 ● Druk op het tabblad ‘Uitpakken’.
+
 ● Dubbelklik op de optie ‘Bestand opslaan’.
+
 ● Klik met de rechtermuisknop op het tabblad ‘OK’.
 
 De bovengenoemde zijn de gecompliceerde stappen waarmee gebruikers Zimbra handmatig naar het PST-type kunnen migreren. Veel experts raden de handmatige methode niet aan, omdat ze het een vervelende en gecompliceerde taak vinden, omdat het de kans vergroot dat de volledige gegevens worden beschadigd en uw mailbox-items worden verwijderd. We raden onze gebruikers aan om Zimbra naar Outlook Converter te gebruiken en hun hele Zimbra-mailbox veilig naar het PST-bestandstype te migreren.
