@@ -3,7 +3,7 @@ Il existe de nombreuses applications client de messagerie qui gèrent les e-mail
 
 **Une solution directe sur la façon d'importer des contacts Zimbra vers Outlook**
 
-Un utilisateur peut importer des contacts Zimbra dans Outlook en utilisant la méthode manuelle et l'outil automatisé, cependant, nous suggérons fortement d'éviter d'utiliser la méthode manuelle car elle est trop longue et n'offre aucune garantie d'importer l'intégralité des contacts Zimbra. Nous vous suggérons d'opter pour KDETools Zimbra to Outlook Converter car il déplace les éléments de contact Zimbra vers Outlook et plusieurs autres formats de fichiers tels que NSF, PDF, EML, PST, MSG, HTML, EMLX, etc. L'outil puissant permet à l'utilisateur de afficher les coordonnées telles que le surnom, le nom, la date de naissance, le nom du conjoint, etc.
+Un utilisateur peut importer des contacts Zimbra vers Outlook en utilisant la méthode manuelle et l'outil automatisé, cependant, nous suggérons fortement d'éviter d'utiliser la méthode manuelle car elle est trop longue et n'offre aucune garantie d'importer l'intégralité des contacts Zimbra. Nous vous suggérons d'opter pour KDETools Zimbra to Outlook Converter car il déplace les éléments de contact Zimbra vers Outlook et plusieurs autres formats de fichiers tels que NSF, PDF, EML, PST, MSG, HTML, EMLX, etc. L'outil puissant permet à l'utilisateur de afficher les coordonnées telles que le surnom, le nom, la date de naissance, le nom du conjoint, etc.
 
 **Apprenez une méthode sûre pour importer des contacts Zimbra dans Outlook**
 
