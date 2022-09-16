@@ -1,6 +1,6 @@
 
 
-Banyak orang mencari metode yang andal untuk mengekspor Zimbra ke Office 365 karena mereka ingin menghindari risiko keamanan data mereka. Pengguna mencari metode profesional yang dapat digunakan pengguna untuk mengekspor kotak surat Zimbra ke akun Office 365 secara langsung. Sebagian besar pengguna beralih dari Zimbra ke Office 365 karena beberapa alasan. Blog ini membahas solusi profesional untuk mengekspor Zimbra ke Office 365 secara langsung.
+Banyak orang mencari metode yang andal untuk mengekspor Zimbra ke Office 365 karena mereka ingin menghindari risiko keamanan data mereka. Pengguna mencari metode profesional yang dapat digunakan pengguna untuk mengekspor kotak surat Zimbra ke akun Office 365 secara langsung. Sebagian besar pengguna beralih dari Zimbra ke Office 365 karena beberapa alasan. Blog ini membahas solusi profesional untuk mengekspor Zimbra ke Office365 secara langsung.
 
 **Ketahui Solusi Pakar Cara Mengekspor Zimbra ke Office 365 Secara Langsung dan Aman**
 
