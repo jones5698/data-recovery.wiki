@@ -4,7 +4,7 @@ Molti client Zimbra cercano spesso un modo affidabile per esportare Zimbra Mail 
 
 **Scopri un modo sicuro per esportare i messaggi di posta Zimbra su Exchange Server**
 
-Non pensare nemmeno di utilizzare l'approccio manuale poiché aumenterai solo le possibilità di perdere i dati e danneggiarli. Il metodo manuale non garantisce un risultato positivo quindi ti suggeriamo di evitare di usarlo. Se stai cercando un modo sicuro per esportare Zimbra Mail su Exchange Server, allora KDETools Zimbra to Outlook Converter è la soluzione. Questo versatile software può migrare facilmente i file Zimbra a più di 15 applicazioni client di posta elettronica in modo sicuro. Nella prossima sezione, discuteremo di come un utente può esportare i messaggi di posta Zimbra su Exchange Server.
+Non pensare nemmeno di utilizzare l'approccio manuale poiché aumenterai solo le possibilità di perdere i dati e danneggiarli. Il metodo manuale non garantisce un risultato positivo quindi ti suggeriamo di evitare di usarlo. Se stai cercando un modo sicuro per esportare Zimbra su Exchange Server, allora KDETools Zimbra to Outlook Converter è la soluzione. Questo versatile software può migrare facilmente i file Zimbra a più di 15 applicazioni client di posta elettronica in modo sicuro. Nella prossima sezione, discuteremo di come un utente può esportare i messaggi di posta Zimbra su Exchange Server.
 
 **Esporta la casella di posta Zimbra su Exchange Server tramite KDETools Convertitore da Zimbra a Outlook**
 
