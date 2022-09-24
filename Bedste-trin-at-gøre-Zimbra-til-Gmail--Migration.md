@@ -4,7 +4,7 @@ Er du i tvivl om, hvordan du migrerer Zimbra-kontakter, e-mails og kalendere til
 
 Som du allerede er klar over, at en bruger kan få adgang til Zimbra Desktop gratis. Der er to måder at migrere Zimbra-kontakter, e-mails og kalendere til en Gmail-konto. En bruger bør dog med forsigtighed beslutte, hvilken løsning de skal bruge til at udføre Zimbra til Gmail-migrering på en sikker måde uden at slette selv et enkelt Zimbra-postkasseelement.
 
-**Know-how til at migrere Zimbra-e-mails til Gmail:**
+**Know-how til at migrere Zimbra e-mails til Gmail:**
 
 **En bruger skal først migrere Zimbra-e-mails til TGZ-filer ved at følge nedenstående trin:**
 
