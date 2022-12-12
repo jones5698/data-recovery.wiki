@@ -1,4 +1,4 @@
-Como a maioria de vocês já sabe que o Zimbra Desktop é um cliente de e-mail gratuito, no entanto, a maioria dos usuários ainda prefere importar o Zimbra para o Gmail, pois não consegue usar o Zimbra. Os usuários procuram uma solução profissional e instantânea para [importar Zimbra para Gmail](https://www.kdetools.com/zimbra/gmail/). O Zimbra compreende um servidor de e-mail e um cliente web. Os usuários preferem usar o Gmail, pois é um serviço de e-mail gratuito e uma ampla gama de aplicativos, como Docs, Sheets, Analytics, Books, Drive, etc. Este blog é um guia passo a passo sobre como importar e-mails do Zimbra para o Gmail manualmente e uma ferramenta de terceiros.
+Como a maioria de vocês já sabe que o Zimbra Desktop é um cliente de e-mail gratuito, no entanto, a maioria dos usuários ainda prefere importar o Zimbra para o Gmail, pois não consegue usar o Zimbra. Os usuários procuram uma solução profissional e instantânea para [importar Zimbra para Gmail](https://www.kdetools.com/zimbra/gmail/). O Zimbra compreende um servidor de e-mail e um cliente web. Os usuários preferem usar o Gmail, pois é um serviço de e-mail gratuito e uma ampla gama de aplicativos, como Docs, Sheets, Analytics, Books, Drive, etc. Este blog é um guia passo a passo sobre como importar e-mails do Zimbra para Gmail manualmente e uma ferramenta de terceiros.
 
 **Como importar o Zimbra para o Gmail manualmente?**
 
@@ -20,7 +20,7 @@ Como a maioria de vocês já sabe que o Zimbra Desktop é um cliente de e-mail g
 
 ● Clique em OK.
 
-Verifique se você não está seguindo o método manual para importar o Zimbra para a conta do Gmail. Não cometa um grande erro ao implementar as etapas mencionadas acima, pois uma etapa incorreta pode causar perda de dados e apagar todos os seus dados e torná-los inacessíveis. Certifique-se de não correr riscos e opte por uma ferramenta de terceiros.
+Verifique se você não está seguindo o método manual para importar Zimbra para Gmail. Não cometa um grande erro ao implementar as etapas mencionadas acima, pois uma etapa incorreta pode causar perda de dados e apagar todos os seus dados e torná-los inacessíveis. Certifique-se de não correr riscos e opte por uma ferramenta de terceiros.
 
 **KDETools Zimbra to Gmail Converter: Um método profissional para importar o Zimbra para o Gmail diretamente**
 
