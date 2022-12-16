@@ -2,7 +2,7 @@ Most of you are already aware of the fact that Zimbra email client can be used i
 
 **Find Out the Manual Steps to Export Zimbra Mailbox to PST Format** 
 
-In this section, we have mentioned in detail the manual steps to export Zimbra mailbox to PST. We highly suggest you follow every step carefully as one mistake can lead to loss of data and corruption. We recommend our readers to opt for a free Zimbra Mailbox Migration Tool as it is one of the best ways to export Zimbra Mailbox to PST.
+In this section, we have mentioned in detail the manual steps to export Zimbra mailbox to PST. We highly suggest you follow every step carefully as one mistake can lead to loss of data and corruption. We recommend our readers to opt for a free Zimbra Mailbox Migration Tool as it is one of the best ways to export Zimbra to PST.
 
 ● Open and run Zimbra Desktop on your operating system.
 
