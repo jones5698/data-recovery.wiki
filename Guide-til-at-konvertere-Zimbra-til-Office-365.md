@@ -1,5 +1,5 @@
 
-Zimbra tilgås af mange brugere fra hele verden for at administrere deres e-mails og gemme vigtige data. Nogle brugere finder det dog en udfordrende opgave at bruge Zimbra-skrivebordet, da de finder det svært at bruge. Denne blog indeholder detaljer om, hvordan du konverterer Zimbra til Office 365-konto ved at bruge et tredjepartsværktøj og den manuelle måde. Begå ikke de almindelige og store fejl ved at bruge den manuelle metode til at udføre konvertering af data fra Zimbra til Office 365.
+Zimbra tilgås af mange brugere fra hele verden for at administrere deres e-mails og gemme vigtige data. Nogle brugere finder det dog en udfordrende opgave at bruge Zimbra-skrivebordet, da de finder det svært at bruge. Denne blog indeholder detaljer om, hvordan du konverterer Zimbra til Office 365 konto ved at bruge et tredjepartsværktøj og den manuelle måde. Begå ikke de almindelige og store fejl ved at bruge den manuelle metode til at udføre konvertering af data fra Zimbra til Office 365.
 
 **Den manuelle metode til at konvertere Zimbra til Office 365**
 
