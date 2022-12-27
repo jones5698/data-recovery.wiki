@@ -1,6 +1,6 @@
 
 
-Zimbra è un'applicazione client di posta elettronica complicata e molti utenti trovano difficile utilizzarla, quindi preferiscono passare all'archiviazione cloud. Questo blog illustra una guida rapida su come [importare Zimbra in Office 365](https://www.kdetools.com/zimbra/office-365.html). Leggi il blog per scoprire un metodo sicuro e professionale utilizzando il quale puoi importare file di qualsiasi dimensione poiché non ci sono restrizioni e limitazioni. Usa il potente strumento per importare gli elementi della casella di posta Zimbra su O 365 senza correre alcun rischio.
+Zimbra è un'applicazione client di posta elettronica complicata e molti utenti trovano difficile utilizzarla, quindi preferiscono passare all'archiviazione cloud. Questo blog illustra una guida rapida su come [importare Zimbra a Office 365](https://www.kdetools.com/zimbra/office-365.html). Leggi il blog per scoprire un metodo sicuro e professionale utilizzando il quale puoi importare file di qualsiasi dimensione poiché non ci sono restrizioni e limitazioni. Usa il potente strumento per importare gli elementi della casella di posta Zimbra su O 365 senza correre alcun rischio.
 
 
 **Convertitore da Zimbra a Office 365: una soluzione rapida per importare file Zimbra in Office 365**
