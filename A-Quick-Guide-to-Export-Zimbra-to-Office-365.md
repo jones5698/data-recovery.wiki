@@ -23,7 +23,9 @@ By following the above manual steps the users can export Zimbra files to Office 
 **3 Common Reasons Why a User Export Zimbra Files to Office 365**
 
 ● The users can access password-protected, corrupt, and damaged files in Office 365.
+
 ● Most users want to avoid facing Zimbra files error so they switch to Office 365.
+
 ● The users want to use a secure medium to store their items so they switch to Office 365.
 
 **KDETOOLS Zimbra to Office 365 Converter: A Direct Method to Export Zimbra Files in Office 365**
