@@ -25,7 +25,7 @@ Konverter Zimbra ke PST KDETools dapat dengan mudah mengekspor file Zimbra ke fo
 
 ● Klik tombol 'OK'.
 
-Yang tercantum di atas adalah langkah-langkah tentang cara mengekspor file Zimbra ke format file PST dengan menggunakan KDETools Zimbra to Outlook Converter. Pastikan Anda tidak membuat kesalahan dengan menggunakan pendekatan manual untuk mengekspor file Zimbra ke format PST. Kami sangat menyarankan Anda memilih alat otomatis yang andal dan profesional untuk mengekspor file Zimbra ke format PST dengan aman. Dengan menggunakan perangkat lunak profesional, pengguna dapat mengekspor file Zimbra ke format file apa pun tanpa hambatan.
+Yang tercantum di atas adalah langkah-langkah tentang cara mengekspor file Zimbra ke format file PST dengan menggunakan KDETools Zimbra to Outlook Converter. Pastikan Anda tidak membuat kesalahan dengan menggunakan pendekatan manual untuk mengekspor Zimbra ke format PST. Kami sangat menyarankan Anda memilih alat otomatis yang andal dan profesional untuk mengekspor file Zimbra ke format PST dengan aman. Dengan menggunakan perangkat lunak profesional, pengguna dapat mengekspor file Zimbra ke format file apa pun tanpa hambatan.
 
 **Ringkasan**
 
