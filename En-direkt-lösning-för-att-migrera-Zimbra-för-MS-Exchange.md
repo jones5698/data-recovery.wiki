@@ -3,7 +3,9 @@ De flesta läsare är redan medvetna om att Zimbra Mailboxes Migration Wizard f�
 **Under migreringsprocessen kan användarna använda Zimbra Mailboxes Migration Wizard för att initiera nedanstående uppgifter:**
 
 ● Användarna kan skapa en loggfil för felsökning eller eventuella fel som uppstått.
+
 ● Användarna kan migrera Zimbra-postlådeobjekt som adressböcker, kalendrar, kontakter, bilagor, etc.
+
 ● Användarna kan skapa ett konto på Zimbra Mailboxes Migration Wizard.
 
 **Upptäck hur du får behörigheter för Zimbra Migration Wizard**
@@ -11,6 +13,7 @@ De flesta läsare är redan medvetna om att Zimbra Mailboxes Migration Wizard f�
 När en användare startar Zimbra Migration Wizard på sitt system, visas ett popup-fönster för att välja MAPI-profilen som en användare ska använda för att ansluta till Exchange-servern. Användaren måste ha administratörsbehörighet.
 
 ● Användaren måste logga in på ett konto som har behörighet att köra den tillfälliga MAPI-profilen. En annan sak som bör komma ihåg är att kontot bör vara en del av Windows administratörsgrupp.
+
 ● Användaren bör öppna MAPI-profilen som kommer att användas för att migrera Zimbra-postlådeobjekten och som kommer att startas.
 
 **Kunskap om att migrera Zimbra Mailboxes Migration Wizard till Exchange Server**
@@ -18,6 +21,7 @@ När en användare startar Zimbra Migration Wizard på sitt system, visas ett po
 Låt oss informera våra läsare om att innan de testar denna migreringsprocess bör användarna skapa en kommunikationsstrategi för att informera användarna om Zimbras e-postprogram och tillåta användare att använda den nya e-postadressen som lösenord och användarnamn. En serie frågor kommer att visas i Zimbra Mailboxes Migration Wizard om hur man konfigurerar de nya användarkontona i Zimbra Mailboxes Migration Wizard. Vi har sammanställt en lista med några viktiga saker som en användare bör tänka på:
 
 ● Se till att du funderar på vilken domän som användarna ska migrera data.
+
 ● Hur användarna kommer att utföra migreringsprocessen, oavsett om det är till utvalda grupper eller enskilda konton.
 
 Obs! Om en användare migrerar ett postlådeobjekt som är mer än 10 MB, migreras det inte som standard.
