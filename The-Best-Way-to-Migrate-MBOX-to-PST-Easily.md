@@ -44,4 +44,4 @@ Below we have discussed the manual Method to migrate MBOX files to PST file form
 
 The manual approach is not a reliable solution and thus, we suggest you opt for KDETools MBOX to PST Converter as it ensures safety and 100 % result. The tool is integrated with powerful algorithms that allow the user to migrate MBOX files to various file types such as PST, NSF, EML, EMLX, PDF, HTML, MSG, and etc.  It is a safe method to migrate MBOX files to PST format in a short span of time. The MBOX to PST converter supports the ‘Batch Conversion’ feature that helps the user to select multiple files at once. The tool enables the user to migrate single and multiple MBOX files to PST format without installing Outlook on the operating system. The user can migrate MBOX files and attachments to Online Exchange Server and Office 365 directly. 
 
-**Read More:** [https://www.kdetools.com/zimbra/mbox/](https://www.kdetools.com/zimbra/mbox/)
+**Read More:** [https://www.kdetools.com/mbox-to-pst-converter.html](https://www.kdetools.com/mbox-to-pst-converter.html)
