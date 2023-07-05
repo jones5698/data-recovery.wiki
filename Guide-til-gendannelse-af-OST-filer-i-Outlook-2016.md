@@ -7,7 +7,7 @@ Folk i forskellige sektorer af organisationer bruger Outlook i vid udstrækning.
 ● Åbn Outlook og opsæt filerne såsom kontakter, e-mails, vedhæftede filer osv.
 
 ● Konfigurer kontoen, og klik på knappen 'Data file Properties'
-.
+
 ● Klik på fanen 'Avancerede indstillinger'.
 
 ● Klik på "C:\Users\Admin\AppData\Local\Microsoft\Outlook\".
