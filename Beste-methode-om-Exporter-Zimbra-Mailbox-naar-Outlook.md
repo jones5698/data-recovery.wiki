@@ -4,7 +4,7 @@ De meesten van jullie zijn al op de hoogte van het feit dat de e-mailclient van 
 
 **Ontdek de handmatige stappen om Zimbra Mailbox naar PST-indeling te exporteren**
 
-In deze sectie hebben we in detail de handmatige stappen genoemd om de Zimbra-mailbox naar PST te exporteren. We raden u ten zeerste aan om elke stap zorgvuldig te volgen, aangezien één fout kan leiden tot gegevensverlies en corruptie. We raden onze lezers aan om te kiezen voor een gratis Zimbra Mailbox Migration Tool, omdat dit een van de beste manieren is Zimbra Mailbox naar PST te exporteren.
+In deze sectie hebben we in detail de handmatige stappen genoemd om de Zimbra mailbox naar PST te exporteren. We raden u ten zeerste aan om elke stap zorgvuldig te volgen, aangezien één fout kan leiden tot gegevensverlies en corruptie. We raden onze lezers aan om te kiezen voor een gratis Zimbra Mailbox Migration Tool, omdat dit een van de beste manieren is Zimbra Mailbox naar PST te exporteren.
 
 ● Open en voer Zimbra Desktop uit op uw besturingssysteem.
 
