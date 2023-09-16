@@ -30,7 +30,7 @@ By following the above manual steps the users can export Zimbra files to Office 
 
 **KDETOOLS Zimbra to Office 365 Converter: A Direct Method to Export Zimbra Files in Office 365**
 
-KDETools Zimbra to Office 365 converter is a direct method on how to export Zimbra files to Office 365 without deleting your data and in just a few steps. The tool has a user-friendly interface and includes extensive and professional features that help the users to export Zimbra mailbox items in Office 365. The software has several powerful features such as the ‘Batch Conversion’ option that facilitate the users to select several Zimbra files in one go. The advanced tool can export corrupt, encrypted, password-protected, and deleted files.
+KDETools Zimbra to Office 365 converter is a direct method on how to export Zimbra to Office 365 without deleting your data and in just a few steps. The tool has a user-friendly interface and includes extensive and professional features that help the users to export Zimbra mailbox items in Office 365. The software has several powerful features such as the ‘Batch Conversion’ option that facilitate the users to select several Zimbra files in one go. The advanced tool can export corrupt, encrypted, password-protected, and deleted files.
 
 
 **Summary**
