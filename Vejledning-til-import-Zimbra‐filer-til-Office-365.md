@@ -1,5 +1,5 @@
 
-Zimbra er en kompliceret e-mail-klientapplikation, og mange brugere har svært ved at bruge den, så de foretrækker at skifte til cloud storage. Denne blog diskuterer en hurtig guide til, hvordan du importerer Zimbra til Office 365. Læs bloggen for at finde ud af en sikker og professionel metode, som du kan bruge til at importere enhver filstørrelse, da der ikke er nogen begrænsninger og begrænsninger. Brug det kraftfulde værktøj til at importere Zimbra-postkassegenstande til O 365 uden at tage nogen risiko.
+Zimbra er en kompliceret e-mail-klientapplikation, og mange brugere har svært ved at bruge den, så de foretrækker at skifte til cloud storage. Denne blog diskuterer en hurtig guide til, hvordan du importerer Zimbra til Office 365. Læs bloggen for at finde ud af en sikker og professionel metode, som du kan bruge til at importere enhver filstørrelse, da der ikke er nogen begrænsninger og begrænsninger. Brug det kraftfulde værktøj til at [importere Zimbra til Office 365](https://www.kdetools.com/zimbra/office-365.html) uden at tage nogen risiko.
 
 **KDETools Zimbra til Office 365 Converter: En hurtig løsning til at importere Zimbra-filer til Office 365**
 
