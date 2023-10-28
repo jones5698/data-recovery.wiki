@@ -70,4 +70,4 @@ Per garantire una migrazione senza problemi dei tuoi contatti, email e calendari
 
 In sintesi, questo blog ha fornito una guida completa su come migrare in modo rapido e sicuro i contatti, le e-mail e i calendari Zimbra sul tuo account Gmail. Scegli una soluzione professionale per un'esperienza di migrazione senza interruzioni.
 
-**Leggere Altro**: h[ttps://www.kdetools.com/zimbra/gmail/](ttps://www.kdetools.com/zimbra/gmail/)
+**Leggere Altro**: [https://www.kdetools.com/zimbra/gmail/](ttps://www.kdetools.com/zimbra/gmail/)
