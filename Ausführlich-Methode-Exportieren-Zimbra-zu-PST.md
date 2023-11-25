@@ -2,7 +2,7 @@
 
 Die meisten Menschen auf der ganzen Welt nutzen Zimbra Desktop, um an einem Ort auf ihre wichtigen E-Mails, Ordner, Kontakte und viele andere wichtige Dinge zuzugreifen. Ein weiterer wichtiger Grund, warum die meisten Benutzer die E-Mail-Client-Anwendung Zimbra verwenden, ist, dass sie als eine der besten Browserschnittstellen gilt. Die meisten von Ihnen wissen bereits, dass die E-Mail-Clients von Zimbra im Online- und Offline-Modus verwendet werden können. Für einige Benutzer ist es jedoch eine entmutigende Aufgabe, Zimbra Desktop zu verstehen und darauf zuzugreifen. Aus diesem Grund suchen sie nach einer schnellen und dennoch professionellen Lösung, um Zimbra mit Zimbra Converter in das PST-Format zu exportieren.
 
- **Entdecken Sie die manuellen Schritte zum Exportieren der Zimbra-Mailbox in das PST-Format** 
+ **Entdecken Sie die manuellen Schritte zum Exportieren der Zimbra Mailbox in das PST-Format** 
 
 In diesem Abschnitt haben wir die manuellen Schritte zum Exportieren des Zimbra-Postfachs in PST ausführlich erwähnt. Wir empfehlen Ihnen dringend, jeden Schritt sorgfältig zu befolgen, da ein Fehler zu Datenverlust und Datenbeschädigung führen kann. Wir empfehlen unseren Lesern, sich für ein kostenloses Zimbra Mailbox-Migrationstool zu entscheiden, da es eine der besten Möglichkeiten ist, Zimbra Mailbox in PST zu exportieren.
 
