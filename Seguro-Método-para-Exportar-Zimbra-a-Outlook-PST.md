@@ -1,6 +1,7 @@
 
 
-Zimbra Suite admite tanto la importación como la exportación de datos de buzones de correo. Pero el proceso real difiere para el correo web, el escritorio y el servidor. Deberá exportar correos electrónicos desde Zimbra a su sistema local para ver si esa copia local es compatible con MS Outlook. En caso de que sea compatible, puede abrir archivos Zimbra directamente en Outlook. Pero si no es así, lo convertiremos al formato compatible con Outlook.
+Zimbra Suite admite tanto la importación como la exportación de datos de buzones de correo. Pero el proceso real difiere para el correo web, el escritorio y el servidor. Deberá exportar correos electrónicos desde Zimbra a su sistema local para ver si esa copia local es compatible con MS Outlook. En caso de que sea compatible, puede abrir archivos Zimbra en Outlook. Pero si no es así, lo convertiremos al formato compatible con Outlook.
+
 **Así que comencemos primero con el proceso de exportación.**
 
 **Exportar mensajes de correo electrónico desde Zimbra Online Webmail**
