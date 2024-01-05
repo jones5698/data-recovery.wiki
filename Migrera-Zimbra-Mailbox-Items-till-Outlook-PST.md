@@ -4,7 +4,7 @@ För att migrera Zimbra-postlådeobjekt till flera eller olika filformat, föres
 
 **A Verifierar Zimbra TGZ Migration Tool för att migrera Zimbra till olika filtyper**
 
-Välj den kostnadsfria metoden, det vill säga det manuella sättet att migrera Zimbra-postlådeobjekt till olika filtyper, men denna metod är opålitlig och kan orsaka förlust av data och korruption. Användarna kan aldrig få tillgång till postlådeföremålen så det rekommenderas starkt att välja ett professionellt rekommenderat och verifierat Zimbra TGZ-migreringsverktyg för att migrera Zimbra-postlådeföremål till olika filtyper. Zimbra-migreringsverktyget kan enkelt migrera Zimbra-postlådeobjekt till HTML, Gmail, vCal, MSG, PST, Office 365, MBOX, EML, vCard, Exchange Server, PDF, EMLX, NSF, etc. Vi föreslår att du använder KDETools Zimbra TGZ-migreringsverktyg för att migrera Zimbra-postlådeobjekt till olika filtyper.
+Välj den kostnadsfria metoden, det vill säga det manuella sättet att migrera Zimbra-postlådeobjekt till olika filtyper, men denna metod är opålitlig och kan orsaka förlust av data och korruption. Användarna kan aldrig få tillgång till postlådeföremålen så det rekommenderas starkt att välja ett professionellt rekommenderat och verifierat Zimbra TGZ-migreringsverktyg för att migrera Zimbra-postlådeföremål till olika filtyper. Zimbra-migreringsverktyget kan enkelt migrera Zimbra-postlådeobjekt till HTML, Gmail, vCal, MSG, PST, Office 365, MBOX, EML, vCard, Exchange Server, PDF, EMLX, NSF, etc. Vi föreslår att du använder KDETools Zimbra TGZ migrering för att migrera Zimbra-postlådeobjekt till olika filtyper.
 
 **KDETools Zimbra TGZ-migreringsverktyg för att migrera Zimbra Mailbox-objekt till flera filformat**
 
