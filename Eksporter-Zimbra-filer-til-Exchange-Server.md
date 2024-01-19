@@ -1,6 +1,7 @@
 De fleste brugere leder ofte efter en måde at eksportere deres Zimbra-filer til Exchange Server på internettet. Der er ingen direkte metode til at udføre konverteringsprocessen, og den ideelle måde at overføre dine Zimbra-filer til Exchange Server-konto på er ved at bruge Zimbra til Exchange Converter. Overførsel af data kan være en hård opgave, men hvis en bruger vælger en pålidelig og professionel tredjepartsløsning, så kan de nemt udføre eksportprocessen uden besvær. I denne blog vil vi diskutere fordelene ved at bruge Zimbra til Exchange Converter og hvordan man eksporterer data ved hjælp af konverteren.
 
-Brug KDETools Zimbra til Exchange Converter til at eksportere Zimbra-filer til Exchange Server-konto
+**Brug KDETools Zimbra til Exchange Converter til at eksportere Zimbra-filer til Exchange Server konto**
+
 KDETools Zimbra til Exchange Converter er den ideelle løsning til at eksportere Zimbra-filer til en Exchange Server-konto uden at miste nogen data. Det er fuldt udstyret med de nyeste funktioner, der gør hele konverteringsprocessen sikrere. Den består af avancerede algoritmer, der giver brugeren mulighed for at eksportere Zimbra TGZ-filer til Exchange-konto uden nogen hindring. Værktøjet har en kraftfuld funktion, 'Batch Conversion', der giver brugeren mulighed for at vælge flere filer på én gang. Softwaren konverterer enhver type Zimbra-filer, såsom adgangskodebeskyttede, krypterede, korrupte, beskadigede osv.
 
 **Sådan eksporteres Zimbra-filer til Exchange Server-konto?**
