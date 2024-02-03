@@ -15,9 +15,10 @@ Jedes Unternehmen oder jede Firma muss alle ihre Daten sicher an einem Ort speic
 ● Viele Menschen wechseln in die Cloud und Office 365 ist eine der besten verfügbaren Cloud-Anwendungen. Es ist die beste Suite zum Speichern ihrer E-Mails, Aufgaben, Kontakte, Kalender usw.
 
 ● Office 365 verfügt im Vergleich zu Zimbra über eine benutzerfreundliche Oberfläche. Einige Benutzer können Zimbra aufgrund der komplizierten Benutzeroberfläche nicht verwenden.
+
 ● Office 365 verfügt über eine Vielzahl robuster Funktionen und eine intuitive Benutzeroberfläche, was es im Vergleich zum Zimbra-Desktop beliebter macht.
 
-Informieren Sie sich über die vorbereitenden Schritte für die Migration von Zimbra zu Office 365:
+**Informieren Sie sich über die vorbereitenden Schritte für die Migration von Zimbra zu Office 365:**
 
 Wir haben die vorbereitenden Schritte für die Migration von Zimbra zu Office 365 aufgelistet, damit niemand bei der Migration seiner Daten auf ein Problem stößt:
 
