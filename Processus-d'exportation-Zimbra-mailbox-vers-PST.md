@@ -5,7 +5,7 @@ Cependant, certains utilisateurs trouvent difficile de comprendre et d'accéder 
 
 **Découvrez les étapes manuelles pour exporter la boîte aux lettres Zimbra au format PST**
 
-Dans cette section, nous avons mentionné en détail les étapes manuelles pour exporter la boîte aux lettres Zimbra vers PST. Nous vous suggérons fortement de suivre attentivement chaque étape, car une erreur peut entraîner une perte de données et une corruption. Nous recommandons à nos lecteurs d'opter pour un outil de migration de boîte aux lettres Zimbra gratuit, car c'est l'un des meilleurs moyens d'exporter une boîte aux lettres Zimbra vers PST.
+Dans cette section, nous avons mentionné en détail les étapes manuelles pour exporter Zimbra vers PST. Nous vous suggérons fortement de suivre attentivement chaque étape, car une erreur peut entraîner une perte de données et une corruption. Nous recommandons à nos lecteurs d'opter pour un outil de migration de boîte aux lettres Zimbra gratuit, car c'est l'un des meilleurs moyens d'exporter une boîte aux lettres Zimbra vers PST.
 
 ● Ouvrez et exécutez Zimbra Desktop sur votre système d'exploitation.
 
