@@ -8,7 +8,7 @@ Con infinite opzioni per selezionare lo strumento di migrazione da Zimbra a Offi
 
 Cerca servizi di assistenza clienti poiché l'azienda dovrebbe sforzarsi di offrire servizi di assistenza clienti 24 ore su 24, 7 giorni su 7 ai propri clienti. Puoi anche navigare nei motori di ricerca ed esaminare le recensioni dello strumento pubblicate dagli utenti esistenti o attuali per assicurarti di ottenere il miglior software di migrazione da Zimbra a Office 365. Inoltre, prova la versione demo dello strumento per sapere se soddisfa i tuoi requisiti specifici.
 
-**Perché gli utenti migrano le e-mail da Zimbra a Office 365?**
+**Perché gli utenti migrano e-mail da Zimbra a Office 365?**
 
 Ogni azienda o azienda ha bisogno di avere tutti i propri dati archiviati in un unico posto in modo sicuro. Questa sezione illustra alcuni dei motivi principali per cui gli utenti eseguono la migrazione da Zimbra a Office 365:
 
